@@ -5,7 +5,7 @@ kategorilere ayırmasını, aylık bütçe limitleri belirlemesini, birikim hede
 oluşturmasını ve finansal durumunu grafikler ve PDF raporlarla incelemesini
 sağlayan **Python tabanlı modüler** bir uygulamadır.
 
-![Testler](https://github.com/KULLANICI_ADI/SmartFinance/actions/workflows/tests.yml/badge.svg)
+![Testler](https://github.com/mirackeskinn/SmartFinance/actions/workflows/tests.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Lisans](https://img.shields.io/badge/lisans-MIT-green)
 
