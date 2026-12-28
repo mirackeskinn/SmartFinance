@@ -11,7 +11,7 @@ sağlayan **Python tabanlı modüler** bir uygulamadır.
 
 ## 🌐 Hemen deneyin (kurulum gerekmez)
 
-**Çevrimiçi demo:** https://KULLANICI_ADI-smartfinance.streamlit.app
+**Çevrimiçi demo:** https://mirackeskinn-smartfinance.streamlit.app
 
 Bilgisayardan veya telefondan tarayıcıyla açılır. Her ziyaretçi örnek verilerle
 dolu, **kendine ait geçici** bir oturumla başlar; eklenen kayıtlar başkaları
